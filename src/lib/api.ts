@@ -56,7 +56,7 @@ export async function admin<T = void>(fn: string, args: Record<string, unknown> 
   }
 }
 
-export const linkDoParticipante = (slug: string) => `${location.origin}/a/${slug}`
+export const linkDoParticipante = (slug: string) => `${location.origin}${import.meta.env.BASE_URL}a/${slug}`
 
 export async function copiar(texto: string) {
   try {

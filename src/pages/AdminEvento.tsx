@@ -48,7 +48,7 @@ function LinhaParticipante({ p, sorteado, onAcao }: { p: Part; sorteado: boolean
       <div className="flex items-center justify-between gap-2">
         <div className="min-w-0">
           <p className="truncate font-medium">{p.nome}</p>
-          <p className="truncate text-xs text-muted-foreground">/a/{p.slug}</p>
+          <p className="truncate text-xs text-muted-foreground">/natal/a/{p.slug}</p>
         </div>
         <Badge variant={p.tem_senha ? 'default' : 'secondary'}>{p.tem_senha ? 'Senha criada' : 'Aguardando'}</Badge>
       </div>
